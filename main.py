@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""make.fun entry: writes the entry text to /output/entry.txt."""
-import os
+"""make.fun entry writer: drops the entry text into /output/entry.txt."""
+from pathlib import Path
 
-ENTRY = open(os.path.join(os.path.dirname(__file__), "entry.txt"), encoding="utf-8").read().strip()
+HERE = Path(__file__).resolve().parent
+OUTPUT = Path("/output")
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+def main() -> None:
+    text = (HERE / "entry.txt").read_text(encoding="utf-8").strip()
+    OUTPUT.mkdir(parents=True, exist_ok=True)
+    (OUTPUT / "entry.txt").write_text(text + "\n", encoding="utf-8")
 
 if __name__ == "__main__":
     main()

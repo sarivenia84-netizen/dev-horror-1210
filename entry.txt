@@ -1,1 +1,1 @@
-Committed a production DB password to a public repo, deleted it that night, but git history preserved the secret, and I kept getting login alerts at 3 AM for weeks
+I pushed a dummy key to a public repo and revoked it in seconds, yet each night at 3 AM something still logs in with it, from a clone I can never find.
