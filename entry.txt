@@ -1,1 +1,1 @@
-Committed a production DB password to a public repo then deleted it that night the git history still preserved the secret and I kept getting login alerts at 3 AM for weeks
+Committed a production DB password to a public repo, deleted it that night, but git history preserved the secret, and I kept getting login alerts at 3 AM for weeks
