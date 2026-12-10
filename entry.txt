@@ -1,1 +1,1 @@
-I committed an API key to a public repo and revoked it in seconds, yet somewhere a clone from that minute still holds it — and every night at 3 AM, something logs in with it.
+Committed a production DB password to a public repo then deleted it that night the git history still preserved the secret and I kept getting login alerts at 3 AM for weeks
